@@ -1,0 +1,40 @@
+# ═══════════════════════════════════════════════
+#  TASKORA — .gitignore (root of monorepo)
+# ═══════════════════════════════════════════════
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files — NEVER commit these
+.env
+.env.local
+.env.production
+.env.development
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# Build output
+frontend/dist/
+frontend/build/
+admin-panel/dist/
+
+# Jest coverage
+coverage/
+backend/coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs
+logs/
+*.log
+
+# Render
+.render-buildinfo.json
